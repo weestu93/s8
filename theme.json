@@ -1,0 +1,286 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"layout": {
+			"contentSize": "72rem",
+			"wideSize": "90rem"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{
+					"slug": "black",
+					"color": "#080809",
+					"name": "Matte Black"
+				},
+				{
+					"slug": "charcoal",
+					"color": "#111114",
+					"name": "Charcoal"
+				},
+				{
+					"slug": "charcoal-elevated",
+					"color": "#18181c",
+					"name": "Charcoal Elevated"
+				},
+				{
+					"slug": "olive",
+					"color": "#4a5d3a",
+					"name": "Olive Drab"
+				},
+				{
+					"slug": "slate",
+					"color": "#2a2d32",
+					"name": "Slate"
+				},
+				{
+					"slug": "slate-light",
+					"color": "#3d4249",
+					"name": "Slate Light"
+				},
+				{
+					"slug": "slate-text",
+					"color": "#9ca3af",
+					"name": "Slate Text"
+				},
+				{
+					"slug": "white",
+					"color": "#f9fafb",
+					"name": "White"
+				},
+				{
+					"slug": "accent",
+					"color": "#39ff14",
+					"name": "Tactical Accent"
+				},
+				{
+					"slug": "accent-text",
+					"color": "#080809",
+					"name": "Accent Text"
+				},
+				{
+					"slug": "danger",
+					"color": "#ff3b30",
+					"name": "Danger"
+				},
+				{
+					"slug": "warning",
+					"color": "#ff9500",
+					"name": "Warning"
+				},
+				{
+					"slug": "success",
+					"color": "#30d158",
+					"name": "Success"
+				}
+			],
+			"gradients": [
+				{
+					"slug": "hero-overlay",
+					"gradient": "linear-gradient(180deg, rgba(8, 8, 9, 0.55) 0%, rgba(8, 8, 9, 0.92) 100%)",
+					"name": "Hero Overlay"
+				},
+				{
+					"slug": "card-overlay",
+					"gradient": "linear-gradient(0deg, rgba(8, 8, 9, 0.95) 0%, rgba(8, 8, 9, 0.2) 60%)",
+					"name": "Card Overlay"
+				}
+			]
+		},
+		"typography": {
+			"fluid": true,
+			"defaultFontSizes": false,
+			"fontFamilies": [
+				{
+					"fontFamily": "\"Rajdhani\", \"Segoe UI\", sans-serif",
+					"slug": "display",
+					"name": "Rajdhani Display"
+				},
+				{
+					"fontFamily": "\"DM Sans\", \"Segoe UI\", sans-serif",
+					"slug": "body",
+					"name": "DM Sans Body"
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "xs",
+					"size": "0.8125rem",
+					"name": "Extra Small",
+					"fluid": {
+						"min": "0.75rem",
+						"max": "0.8125rem"
+					}
+				},
+				{
+					"slug": "sm",
+					"size": "0.9375rem",
+					"name": "Small",
+					"fluid": {
+						"min": "0.875rem",
+						"max": "0.9375rem"
+					}
+				},
+				{
+					"slug": "base",
+					"size": "1.0625rem",
+					"name": "Base",
+					"fluid": {
+						"min": "1rem",
+						"max": "1.0625rem"
+					}
+				},
+				{
+					"slug": "lg",
+					"size": "1.25rem",
+					"name": "Large",
+					"fluid": {
+						"min": "1.125rem",
+						"max": "1.25rem"
+					}
+				},
+				{
+					"slug": "xl",
+					"size": "1.75rem",
+					"name": "Extra Large",
+					"fluid": {
+						"min": "1.375rem",
+						"max": "1.75rem"
+					}
+				},
+				{
+					"slug": "2xl",
+					"size": "2.5rem",
+					"name": "2X Large",
+					"fluid": {
+						"min": "1.75rem",
+						"max": "2.5rem"
+					}
+				},
+				{
+					"slug": "3xl",
+					"size": "3.75rem",
+					"name": "3X Large",
+					"fluid": {
+						"min": "2.25rem",
+						"max": "3.75rem"
+					}
+				},
+				{
+					"slug": "hero",
+					"size": "5.5rem",
+					"name": "Hero",
+					"fluid": {
+						"min": "2.75rem",
+						"max": "5.5rem"
+					}
+				}
+			]
+		},
+		"spacing": {
+			"units": ["px", "rem", "em", "%", "vw", "vh"],
+			"spacingSizes": [
+				{ "slug": "xs", "size": "0.5rem", "name": "XS" },
+				{ "slug": "sm", "size": "0.75rem", "name": "SM" },
+				{ "slug": "md", "size": "1rem", "name": "MD" },
+				{ "slug": "lg", "size": "1.5rem", "name": "LG" },
+				{ "slug": "xl", "size": "2rem", "name": "XL" },
+				{ "slug": "2xl", "size": "3rem", "name": "2XL" },
+				{ "slug": "3xl", "size": "4.5rem", "name": "3XL" },
+				{ "slug": "section", "size": "clamp(3rem, 2rem + 5vw, 6rem)", "name": "Section" }
+			]
+		},
+		"border": {
+			"radius": {
+				"default": "4px"
+			}
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--black)",
+			"text": "#e5e7eb"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--body)",
+			"fontSize": "var(--wp--preset--font-size--base)",
+			"lineHeight": "1.6"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--display)",
+					"fontWeight": "700",
+					"lineHeight": "1.1",
+					"letterSpacing": "0.04em",
+					"textTransform": "uppercase"
+				},
+				"color": {
+					"text": "var(--wp--preset--color--white)"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--white)"
+				},
+				":hover": {
+					"color": {
+						"text": "var(--wp--preset--color--accent)"
+					}
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--accent)",
+					"text": "var(--wp--preset--color--accent-text)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--display)",
+					"fontWeight": "700",
+					"letterSpacing": "0.12em",
+					"textTransform": "uppercase",
+					"fontSize": "var(--wp--preset--font-size--sm)"
+				},
+				"border": {
+					"radius": "2px"
+				},
+				":hover": {
+					"color": {
+						"background": "#2de010"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/button": {
+				"variations": {
+					"outline": {
+						"border": {
+							"color": "rgba(255, 255, 255, 0.35)",
+							"width": "2px",
+							"style": "solid"
+						},
+						"color": {
+							"background": "transparent",
+							"text": "var(--wp--preset--color--white)"
+						}
+					}
+				}
+			},
+			"core/group": {
+				"spacing": {
+					"padding": {
+						"top": "var(--wp--preset--spacing--section)",
+						"bottom": "var(--wp--preset--spacing--section)"
+					}
+				}
+			}
+		}
+	},
+	"templateParts": [],
+	"customTemplates": []
+}
